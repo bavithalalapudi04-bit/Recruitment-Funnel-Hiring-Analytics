@@ -1,0 +1,13 @@
+job_id,job_title,department,location
+101,Data Analyst,Analytics,Hyderabad
+102,SQL Analyst,Analytics,Hyderabad
+103,Power BI Developer,Analytics,Bengaluru
+104,HR Executive,Human Resources,Hyderabad
+105,Recruitment Coordinator,Human Resources,Hyderabad
+106,Software Engineer,Engineering,Bengaluru
+107,QA Analyst,Engineering,Hyderabad
+108,Business Analyst,Business,Pune
+109,Operations Analyst,Operations,Hyderabad
+110,Support Analyst,Operations,Chennai
+111,Data Engineer,Engineering,Hyderabad
+112,MIS Executive,Operations,Hyderabad

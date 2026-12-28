@@ -15,9 +15,6 @@ All data is synthetic and created for practice. It does not represent a real com
 - `data/applicants.csv`, `data/jobs.csv`, `data/applications.csv`: source data
 - `recruitment_analytics.sql`: database creation, data-quality checks and 20 business queries plus a Power BI export query
 - `Recruitment_Analytics_Excel.xlsx`: source tables, analysis summaries and charts
-- `POWER_BI_GUIDE.md`: relationship model, DAX measures and dashboard layout
-- `PROJECT_REPORT.md`: findings, limitations and recommendations
-- `RESUME_AND_INTERVIEW.md`: honest resume bullets and interview preparation
 
 ## How to reproduce
 1. Install MySQL Community Server and MySQL Workbench.
